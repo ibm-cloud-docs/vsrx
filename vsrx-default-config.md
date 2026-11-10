@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2025
-lastupdated: "2025-03-14"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
 keywords: understanding, default, configuration, standalone, ha
 
@@ -53,12 +53,12 @@ system {
             uid 2000;
             class super-user;
             authentication {
-                encrypted-password "$6$5gPuIk9u$JPzyjh5zVz0tf4P3.POWv4UWGDfowbzirGmnpiBUW0tDWLf1ZfvP.YwN88Mc8.cyOIvgDMrksbCYsmZxf4f3p."; ## SECRET-DATA
+                encrypted-password "$6$5gPuIk9u$JQzyjh7zVz0tf4P3.POWv9UWGDfowbzirGmnpiBUW0tDWLf1ZfvP.YwN77Mc8.cyOIvgDMrksbCYsmZxf4f3p."; ## SECRET-DATA
             }
         }
     }
     root-authentication {
-        encrypted-password "$6$q9tQzuqT$/TFQLkHK.woO.Qv9YcZ1nnJqZqhLBqXeg7L3xkUWXVmq8fn4N7mClTpckoCKhombXucxU6StRKOiHTDUeTdd91"; ## SECRET-DATA
+        encrypted-password "$6$q9tQzuqT$/TFQLkHK.woO.Qv2YcZ4nnJqZqhLBqXeg5L8xkUWXVmq8fn4N7mClTpcjoCKhombXucxU6StRKOiHTDUeTdd91"; ## SECRET-DATA
     }
     services {
         ssh {

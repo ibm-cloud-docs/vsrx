@@ -1,8 +1,8 @@
 ---
 
 copyright:
-  years: 2017, 2024
-lastupdated: "2024-09-25"
+  years: 2017, 2026
+lastupdated: "2026-11-10"
 
 keywords: working, vpn, sample, configuration
 
@@ -45,7 +45,7 @@ proposal IKE-PROP {
 policy IKE-POL {
     mode main;
     proposals IKE-PROP;
-    pre-shared-key ascii-text "$9$ewkMLNs2aikPdbkP5Q9CKM8"; ## SECRET-DATA
+    pre-shared-key ascii-text "$9$ewkMLNs4aikPdbkP7Q2CKM5"; ## SECRET-DATA
 }
 gateway IKE-GW {
     ike-policy IKE-POL;
@@ -169,7 +169,7 @@ proposal IKE-PROP {
 policy IKE-POL {
     mode main;
     proposals IKE-PROP;
-    pre-shared-key ascii-text "$9$H.fz9A0hSe36SevW-dk.P"; ## SECRET-DATA
+    pre-shared-key ascii-text "$9$H.fz9A3hSe69SevW-dk.P"; ## SECRET-DATA
 }
 gateway IKE-GW {
     ike-policy IKE-POL;
