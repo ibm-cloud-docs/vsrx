@@ -2,7 +2,7 @@
 
 copyright:
   years: 2017, 2026
-lastupdated: "2026-09-03"
+lastupdated: "2026-12-01"
 
 keywords: version, base version, release notes, juniper
 
@@ -22,6 +22,7 @@ You can click the **Version information** link for each entry to get more detail
 
 | Base version | Release version | Architecture model | Hypervisor | Release date | Version information |
 | --- | --- | --- | --- | --- | --- |
+| 25.2R2-S2 | 25.2R2-S2.2 | 3.0 | Ubuntu 24.04 with KVM | 1 December 2026 | [More information](https://supportportal.juniper.net/s/article/25-2R2-S2-SRN){: external} |
 | 25.2R2-S1 | 25.2R2-S1.5 | 3.0 | Ubuntu 24.04 with KVM | 3 September 2026 | [More information](https://supportportal.juniper.net/s/article/25-2R2-S1-SRN){: external} |
 | 23.4R2-S7 | 23.4R2-S7.4 | 3.0 | Ubuntu 22.04 with KVM | 24 June 2026 | [More information](https://supportportal.juniper.net/s/article/23-4R2-S7-SRN){: external} |
 | 23.4R2-S5 | 23.4R2-S5.5 | 3.0 | Ubuntu 22.04 with KVM | 22 July 2025 | [More information](https://supportportal.juniper.net/s/article/23-4R2-S5-SRN-for-SRX){: external} |
